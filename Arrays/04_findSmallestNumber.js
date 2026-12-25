@@ -9,8 +9,8 @@
 let arr = [5, 0, 7, 10, 8, 17, 1];
 
 function findSmallestNumber(arr) {
-    let smallest = arr[0];
-    for (let i = 0; i < arr.length; i++){
+    let smallest = Infinity;
+    for (let i = 0; i < arr.length; i++) {
         if (arr[i] < smallest) {
             smallest = arr[i];
         }
