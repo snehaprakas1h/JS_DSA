@@ -19,3 +19,4 @@ function findLargestNumber(arr) {
 }
 
 console.log(`Largest number in an array is ${findLargestNumber(arr)}`);
+//Largest number in an array is 17
