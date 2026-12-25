@@ -16,4 +16,4 @@ function searchElementReturnIndex(arr, num) {
     return -1;
 }
 
-console.log(searchElementReturnIndex(arr, 10));
+console.log(searchElementReturnIndex(arr, 10)); //3
