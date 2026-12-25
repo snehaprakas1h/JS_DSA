@@ -22,4 +22,5 @@ function secondLargestNumber(arr) {
     return secondLargest;
 }
 
-console.log(`Second largest number is ${secondLargestNumber(arr)}`); //9
+console.log(`Second largest number is ${secondLargestNumber(arr)}`); 
+// Second largest number is 9
